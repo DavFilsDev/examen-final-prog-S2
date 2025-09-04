@@ -34,6 +34,6 @@ public class NoteService {
             totalCoefficient += coefficient;
         }
 
-        return NoteTotal / totalCoefficient ;
+        return (totalCoefficient > 0) ? NoteTotal / totalCoefficient : 0.0;
     }
 }
